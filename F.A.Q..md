@@ -1,1 +1,54 @@
 Frequently Asked Questions
+
+* **Q:** What is Latte Dock and how it begun?
+
+* **Q:** How Latte Dock (auto)starts and why a widget is provided?
+
+* **Q:** Ok I did enable autostart for Latte Dock, but it doesn't work.
+
+* **Q:** Did any other dock inspire you? How Latte Dock compares to other docks?
+
+* **Q:** What technology/programming language does it make use of?
+
+* **Q:** Ok, you convinced me to try it! How can I install it?
+
+* **Q:** Which distributions have packages for it, so to install it via P.M. ?
+
+  **A:** If you are running Arch, you can install [Latte Dock](https://aur.archlinux.org/packages/latte-dock-git/) with an AUR helper.
+If you are running Gentoo, you have to create the kde-misc/latte-dock/ directory under your [custom overlay](https://wiki.gentoo.org/wiki/Custom_repository), `cd` in it and save this [ebuild](https://paste.pound-python.org/show/yj03fyrzSfZlDNNiwKTY/) as latte-dock-9999.ebuild in there.
+
+* **Q:** Where is the configuration(s) stored?
+
+* **Q:** What are some basic configuration options (-i.e position, height, visibility)
+
+* **Q:** What are some expert configuration options to never mess with?
+
+* **Q:** Ok now Latte can't launch. Is there any sample config to restore to?
+
+* **Q:** Can I tweak things like Dock's distance from the screen's border?
+
+* **Q:** Can I tweak a launcher's ico or it's command parameteres?
+
+* **Q:** Will drag 'n' drop ever become a way to rearrange misplaced launchers?
+
+* **Q:** What effects does Latte Dock provide? Can launchers rotate, shake or dim when clicked?
+
+* **Q:** Can you also create an effect to put the icon on fire when clicked?!?
+
+* **Q:** How can someone shutdow *any* effect, so the icons do absolutelly nothing when clicked?
+
+* **Q:** So far so good, but wayland is the future. What the plans are on this?
+
+* **Q:** When support for wayland is provided, will Latte Dock remove it's automagical dependency of X11?
+
+* **Q:** As of writing this F.A.Q. , what is the problem with Qt5.8?
+
+* **Q:** Is there any other hickup or potential problem I should be careful of?
+
+* **Q:** Are there any hopes and wishes for features from the Plasma upstream?
+
+* **Q:** How often new versions will be released and what are your plans?
+
+* **Q:** I am a complete newbie but I want to help you somehow. What can I do?
+
+* **Q:** I know how to programm. What can I do?
