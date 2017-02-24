@@ -10,7 +10,7 @@ Frequently Asked Questions
 
 * **Q:** What technology/programming language does it make use of?
 
-* **Q:** Ok, you convinced me to try it! How can I install it?
+* **Q:** Ok, you convinced me to try it! How can I install it and which are it's dependencies?
 
 * **Q:** Which distributions have packages for it, so to install it via P.M. ?
 
