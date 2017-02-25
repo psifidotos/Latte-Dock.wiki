@@ -105,4 +105,6 @@ But some special features are: Visibility, Zoom Effect and Add widgets/plasmoids
 
 ###  _Q: I added the applet, but it is shown without a shadow like the rest of the icons_  
 
-  _**A:**_
+  _**A:**_ Well, if _any_ applet hasn't a shadow you should either double-check that option `All` is set under Latte Settings -> Appereance, or append `shadows=All` under the proper* containment's `General` settings. 
+
+  *That is usually this -> [1]
