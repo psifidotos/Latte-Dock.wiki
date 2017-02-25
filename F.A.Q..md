@@ -85,3 +85,11 @@ But some special features are: Visibility, Zoom Effect and Add widgets/plasmoids
   - git clone https://github.com/psifidotos/Latte-Dock.git
   - cd Latte-Dock
   - sh install.sh
+
+
+* **Q:** How to add an "History" applet to Latte-dock ?
+  - Create a folder
+  - drag it to the latte-dock as folder view
+  - click with the right mouse button on the new applet
+  - click on folder view setting
+  - edit the `"specify a folder field"` with `"recentdocuments://"`
