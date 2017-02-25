@@ -132,3 +132,6 @@ If what you want to reposition is a whole applet, rather than a launcher in an a
   *That is usually this -> [1]
 
 ###  _Q: Latte is a semantic dock ?_
+
+
+###  _Q: What happens if I drag files on launchers ? ...and about the folder-view, what happens ?_
