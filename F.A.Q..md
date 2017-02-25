@@ -19,6 +19,10 @@ If you are running Gentoo, you have to create the kde-misc/latte-dock/ directory
 
 * **Q:** Where is the configuration(s) stored?
 
+Be careful!!
+`cat ~/.config/lattedock-appletsrc`
+`cat ~/.config/lattedockrc`
+
 * **Q:** What are some basic configuration options (-i.e position, height, visibility)
 
 * **Q:** What are some expert configuration options to never mess with?
