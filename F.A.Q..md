@@ -69,6 +69,7 @@ But some special features are: Visibility, Zoom Effect and Add widgets/plasmoids
 * **Q:** I am a complete newbie but I want to help you somehow. What can I do?
 
 * **Q:** I know how to program. What can I do?
+
 * **Q:** How can I get a crash backtrace ?
 
   **A:** 
@@ -76,4 +77,11 @@ But some special features are: Visibility, Zoom Effect and Add widgets/plasmoids
   - Close Latte's instances by running the command:`killall -9 latte-dock`
   - Run on the terminal, the command: `ddd --gdb --debugger latte-dock` or for the advanced debug mode: `ddd --gdb --debugger latte-dock --debug --with-window --graphics --mask`
   - When it crashes, click `status` from the ddd's menu and then select `backtrace`
-  - By Reporting the backtrace to the developers, it might be useful in order to solve the issue
+  - By reporting the backtrace to the developers, it might be useful in order to solve the issue
+
+* **Q:** How can I install from the current master branch ?
+
+  **A:** You can easily, download and instal from the last master branch by running a script with commands:
+  - git clone https://github.com/psifidotos/Latte-Dock.git
+  - cd Latte-Dock
+  - sh install.sh
