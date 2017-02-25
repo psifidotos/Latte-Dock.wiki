@@ -24,10 +24,15 @@ Save it under some directory for your scripts, make it executable and from  Syst
 
 ###  _Q: Ok, you convinced me to try it! How can I install it and which are it's dependencies?_
 
+  _**A:**_, Download the sources and build **Latte** also remember install the dependencies. Please read [README](https://github.com/psifidotos/Latte-Dock/blob/master/README.md) and [INSTALLATION](https://github.com/psifidotos/Latte-Dock/blob/master/INSTALLATION.md). But if you have problems or doubts you can [ask us](https://github.com/psifidotos/Latte-Dock/issues/203). 
+
 ###  _Q: Which distributions have packages for it, so to install it via P.M. ?_
 
-  _**A:**_ If you are running Arch, you can install [Latte Dock](https://aur.archlinux.org/packages/latte-dock-git/) with an AUR helper.
-If you are running Gentoo, you have to create the kde-misc/latte-dock/ directory under your [custom overlay](https://wiki.gentoo.org/wiki/Custom_repository), `cd` in it and save this [ebuild](https://paste.pound-python.org/show/yj03fyrzSfZlDNNiwKTY/) as latte-dock-9999.ebuild in there.
+  _**A:**_ __openSUSE:__ is our distribution mainly, we are suggest use this [Repository](https://software.opensuse.org/download.html?project=home%3Aaudoban&package=latte-dock)
+
+  __Arch:__ you can install [Latte Dock](https://aur.archlinux.org/packages/latte-dock-git/) with an AUR helper.
+
+  __Gentoo:__ you have to create the kde-misc/latte-dock/ directory under your [custom overlay](https://wiki.gentoo.org/wiki/Custom_repository), `cd` in it and save this [ebuild](https://paste.pound-python.org/show/yj03fyrzSfZlDNNiwKTY/) as latte-dock-9999.ebuild in there.
 
 ###  _Q: Where is the configuration(s) stored?_
 
