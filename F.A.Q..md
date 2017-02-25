@@ -1,95 +1,101 @@
 Frequently Asked Questions
 
-* **Q:** What is Latte Dock and how it begun?
+###  _Q: What is Latte Dock and how it begun?_
 
-* **Q:** How Latte Dock (auto)starts and why a widget is provided?
+###  _Q: How Latte Dock (auto)starts and why a widget is provided?_
 
-  **A:** **Latte** starts from the menu; there is no need to place the widget on your desktop. It is there for testing purposes. The automatic start can be enabled by double-clicking on autostart icon from `settings:/workspace/session/` and than by clicking on `"Add program"` button.
+  _**A:**_ **Latte** starts from the menu; there is no need to place the widget on your desktop. It is there for testing purposes. The automatic start can be enabled by double-clicking on autostart icon from `settings:/workspace/session/` and than by clicking on `"Add program"` button.
 Furthermore, to allow its use, in the only KDE environment, enable the dedicated check box, on `"Advanced"` dialog
 
-* **Q:** Ok I did enable autostart for Latte Dock, but it doesn't work.
+###  _Q: Ok I did enable autostart for Latte Dock, but it doesn't work._
 
-  **A:** A quick and dirty workaround is to delete **Latte** from the autostart list of programs and create a shell script to do the job:  
+  _**A:**_ A quick and dirty workaround is to delete **Latte** from the autostart list of programs and create a shell script to do the job:  
 `#!/bin/sh`  
 `sleep 5 && latte-dock`  
 Save it under some directory for your scripts, make it executable and from  System settings-> Workspace -> Startup and shutdown -> Autostart -> Add script -> choose your script. 
 
-* **Q:** Did any other dock inspire you? How Latte Dock compares to other docks?
+###  _Q: Did any other dock inspire you? How Latte Dock compares to other docks?_
 
-* **Q:** What technology/programming language does it make use of?
+###  _Q: What technology/programming language does it make use of?_
 
-  **A:** **Latte** is mostly writes on **Qt/QML** and **C++14**, but this project would not be possible without **KDE Frameworks5**.
+  _**A:**_ **Latte** is mostly writes on **Qt/QML** and **C++14**, but this project would not be possible without **KDE Frameworks5**.
 
-* **Q:** Ok, you convinced me to try it! How can I install it and which are it's dependencies?
+###  _Q: Ok, you convinced me to try it! How can I install it and which are it's dependencies?_
 
-* **Q:** Which distributions have packages for it, so to install it via P.M. ?
+###  _Q: Which distributions have packages for it, so to install it via P.M. ?_
 
-  **A:** If you are running Arch, you can install [Latte Dock](https://aur.archlinux.org/packages/latte-dock-git/) with an AUR helper.
+  _**A:**_ If you are running Arch, you can install [Latte Dock](https://aur.archlinux.org/packages/latte-dock-git/) with an AUR helper.
 If you are running Gentoo, you have to create the kde-misc/latte-dock/ directory under your [custom overlay](https://wiki.gentoo.org/wiki/Custom_repository), `cd` in it and save this [ebuild](https://paste.pound-python.org/show/yj03fyrzSfZlDNNiwKTY/) as latte-dock-9999.ebuild in there.
 
-* **Q:** Where is the configuration(s) stored?
+###  _Q: Where is the configuration(s) stored?_
 
-  **A:** Be careful!!
+  _**A:**_ Be careful!!
 `cat ~/.config/lattedock-appletsrc`
 `cat ~/.config/lattedockrc`
 
-* **Q:** What are some basic configuration options?
+###  _Q: What are some basic configuration options?_
 
-  **A:** **Latte** is highly configurable. We invite you to explore and configure latte to your pleasure. 👍 
+  _**A:**_ **Latte** is highly configurable. We invite you to explore and configure latte to your pleasure. 👍 
 But some special features are: Visibility, Zoom Effect and Add widgets/plasmoids from Plasma5.
 
-* **Q:** What are some expert configuration options to never mess with?
+###  _Q: What are some expert configuration options to never mess with?_
 
-* **Q:** Ok now Latte can't launch. Is there any sample config to restore to?
+###  _Q: Ok now Latte can't launch. Is there any sample config to restore to?_
 
-* **Q:** Can I tweak things like Dock's distance from the screen's border?
+###  _Q: Can I tweak things like Dock's distance from the screen's border?_
 
-* **Q:** Can I tweak a launcher's ico or it's command parameteres?
+###  _Q: Can I tweak a launcher's ico or it's command parameteres?_
 
-* **Q:** Will drag 'n' drop ever become a way to rearrange misplaced launchers?
+###  _Q: Will drag 'n' drop ever become a way to rearrange misplaced launchers?_
 
-* **Q:** What effects does Latte Dock provide? Can launchers rotate, shake or dim when clicked?
+###  _Q: What effects does Latte Dock provide? Can launchers rotate, shake or dim when clicked?_
 
-* **Q:** Can you also create an effect to put the icon on fire when clicked?!?
+###  _Q: Can you also create an effect to put the icon on fire when clicked?!?_
 
-* **Q:** How can someone shutdown *any* effect, so the icons do absolutely nothing when clicked?
+###  _Q: How can someone shutdown *any* effect, so the icons do absolutely nothing when clicked?_
 
-* **Q:** So far so good, but wayland is the future. What the plans are on this?
+###  _Q: So far so good, but wayland is the future. What the plans are on this?_
 
-* **Q:** When support for wayland is provided, will Latte Dock remove it's auto magical dependency of X11?
+###  _Q: When support for wayland is provided, will Latte Dock remove it's auto magical dependency of X11?_
 
-* **Q:** As of writing this F.A.Q. , what is the problem with Qt5.8?
+###  _Q: As of writing this F.A.Q. , what is the problem with Qt5.8?_
 
-* **Q:** Is there any other hickup or potential problem I should be careful of?
+###  _Q: Is there any other hickup or potential problem I should be careful of?_
 
-* **Q:** Are there any hopes and wishes for features from the Plasma upstream?
+###  _Q: Are there any hopes and wishes for features from the Plasma upstream?_
 
-* **Q:** How often new versions will be released and what are your plans?
+###  _Q: How often new versions will be released and what are your plans?_
 
-* **Q:** I am a complete newbie but I want to help you somehow. What can I do?
+###  _Q: I am a complete newbie but I want to help you somehow. What can I do?_
 
-* **Q:** I know how to program. What can I do?
+###  _Q: I know how to program. What can I do?_
 
-* **Q:** How can I get a crash backtrace ?
+###  _Q: How can I get a crash backtrace ?_
 
-  **A:** 
+  _**A:**_ 
   - Install **ddd**
   - Close Latte's instances by running the command:`killall -9 latte-dock`
   - Run on the terminal, the command: `ddd --gdb --debugger latte-dock` or for the advanced debug mode: `ddd --gdb --debugger latte-dock --debug --with-window --graphics --mask`
   - When it crashes, click `status` from the ddd's menu and then select `backtrace`
   - By reporting the backtrace to the developers, it might be useful in order to solve the issue
 
-* **Q:** How can I install from the current master branch ?
+###  _Q: How can I install from the current master branch ?_  
 
-  **A:** You can easily, download and instal from the last master branch by running a script with commands:
+  __**A:**__ You can easily, download and instal from the last master branch by running a script with commands:
   - git clone https://github.com/psifidotos/Latte-Dock.git
   - cd Latte-Dock
   - sh install.sh
 
 
-* **Q:** How to add an "History" applet to Latte-dock ?
+###  _Q: How to add an "History" applet to Latte-dock ?_  
+
+  _**A:**_
   - Create a folder
   - drag it to the latte-dock as folder view
   - click with the right mouse button on the new applet
   - click on folder view setting
   - edit the `"specify a folder field"` with `"recentdocuments://"`
+
+###  _Q: I added the applet, but it is shown without a shadow like the rest of the icons_  
+
+  _**A:**_
