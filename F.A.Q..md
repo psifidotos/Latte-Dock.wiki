@@ -130,3 +130,7 @@ If what you want to reposition is a whole applet, rather than a launcher in an a
   _**A:**_ Well, if _any_ applet hasn't a shadow you should either double-check that option `All` is set under Latte Settings -> Appereance, or append `shadows=All` under the proper* containment's `General` settings. 
 
   *That is usually this -> [1]
+
+###  _Q: Latte is a semantic dock ?_
+
+  _**A:**_
