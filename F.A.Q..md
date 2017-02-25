@@ -16,6 +16,8 @@ Save it under some directory for your scripts, make it executable and from  Syst
 
 ###  _Q: Did any other dock inspire you? How Latte Dock compares to other docks?_
 
+  _**A:**_ **Latte** have an architecture inspired and based on Plasmashell, but there has also been some inspiration taken from Plank eg: the Visibility modes.
+
 ###  _Q: What technology/programming language does it make use of?_
 
   _**A:**_ **Latte** is mostly writes on **Qt/QML** and **C++14**, but this project would not be possible without **KDE Frameworks5**.
