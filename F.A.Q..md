@@ -4,6 +4,9 @@ Frequently Asked Questions
 
 * **Q:** How Latte Dock (auto)starts and why a widget is provided?
 
+  **A:** The automatic start can be enabled by double-clicking on autostart icon from `settings:/workspace/session/` and than by clicking on `"Add program"` button.
+Furthermore, to allow its use, in the only KDE environment, enable the dedicated check box, on `"Advanced"` dialog
+
 * **Q:** Ok I did enable autostart for Latte Dock, but it doesn't work.
 
 * **Q:** Did any other dock inspire you? How Latte Dock compares to other docks?
