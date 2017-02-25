@@ -26,6 +26,7 @@ If you are running Gentoo, you have to create the kde-misc/latte-dock/ directory
 `cat ~/.config/lattedockrc`
 
 * **Q:** What are some basic configuration options?
+
   **A:** **Latte** is highly configurable. We invite you to explore and configure latte to your pleasure. 👍 
 But some special features are: Visibility, Zoom Effect and Add widgets/plasmoids from Plasma5.
 
