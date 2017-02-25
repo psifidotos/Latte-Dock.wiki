@@ -20,7 +20,7 @@ Save it under some directory for your scripts, make it executable and from  Syst
 
 ###  _Q: What technology/programming language does it make use of?_
 
-  _**A:**_ **Latte** is mostly writes on **Qt/QML** and **C++14**, but this project would not be possible without **KDE Frameworks5**.
+  _**A:**_ **Latte** is mostly written on **Qt/QML** and **C++14**, but this project would not be possible without [**KDE Frameworks5**](https://api.kde.org/frameworks/index.html).
 
 ###  _Q: Ok, you convinced me to try it! How can I install it and which are it's dependencies?_
 
@@ -50,12 +50,11 @@ But some special features are: Visibility, Zoom Effect and Add widgets/plasmoids
  _**A:**_ Config is organized based on `Containments` (eg `[Containments][1]`). Each of those have a number to distuish one from the other and each one also has different blocks of options. That's where `applets` come in to play and each `Containment` has it's applets (usually one - `[Containments][1][Applets][2]`).  So it goes like:  
  `[Containments][NumberOfContainemt][Applets][NumberOf_Applet]`  
 
-Now, applet-2 maybe a series of launchers, a Plasma Widget, anything. Each and every applet also has multiple blocks of configuration. A block might be for generic _applet_ configuration (eg [Containments][1][Applets][2]) or about some more specific options (eg `[Containments][1][Applets][2][Configuration][General]`).
+Now, applet-2 maybe a series of launchers, a Plasma Widget, anything. Each and every applet also has multiple blocks of configuration. A block might be for generic _applet_ configuration (eg `[Containments][1][Applets][2]`) or about some more specific options (eg `[Containments][1][Applets][2][Configuration][General]`).
 
- As you can tell we can't write all about those numerous options, but here is the deal:  
- You can tweak every applet seperately, you can change the appereance order of applets with `appletOrder=No_of_Applet;No_of_Another`, under `[Containments][1][General]`* , you can manually change the `iconSize` in the same block, if want `shadows`, what the `zoomLevel` has to be and etc. A sample is provided [here](http://pastebin.ca/3772307) to see for your self. 
+ As you can tell we can't write all about those numerous options, but here is the deal: You can tweak every applet seperately, you can change the appereance order of applets with `appletOrder=No_of_Applet;No_of_Another`, under `[Containments][1][General]`* , you can manually change the `iconSize` in the same block, if want `shadows`, what the `zoomLevel` has to be and etc. A **sample** is provided [here](http://pastebin.ca/3772307) to see for your self. 
 
- *You see; it _contains_ all the other applets and you tweak under _general_ options
+ *You see, it _contains_ all the other applets and you tweak under _general_ options
 
 ###  _Q: What are some expert configuration options to never mess with?_
 
@@ -66,6 +65,11 @@ Now, applet-2 maybe a series of launchers, a Plasma Widget, anything. Each and e
 ###  _Q: Can I tweak a launcher's ico or it's command parameteres?_
 
 ###  _Q: Will drag 'n' drop ever become a way to rearrange misplaced launchers?_
+
+ _**A:**_ If you misplaced a launcher (or a whole applet), open `~/.config/lattedock-appletsrc`. Search your launcher and decide where you want to place it. Copy `**;**file:///usr/share/applications/myapp.desktop` and place it after the 
+launcher you wish. **Be very careful**; Only the last launcher don't need a ; afterwards! So if you are copying your launcher between two others, you have to make sure that both _before and after_ your replaced launcher, a semicolon exists.
+
+If what you want to reposition is a whole applet, rather than a launcher in an applet, you will find `appletOrder` very usefull. Just note your applet's number and change the order in which applets are written in the previously mentioned option. Did I mentioned to keep a backup before you edit? I did now.
 
 ###  _Q: What effects does Latte Dock provide? Can launchers rotate, shake or dim when clicked?_
 
