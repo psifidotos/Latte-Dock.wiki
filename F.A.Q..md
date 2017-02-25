@@ -47,7 +47,8 @@ But some special features are: Visibility, Zoom Effect and Add widgets/plasmoids
 
 ###  _Q: Inside `~/.config/lattedock-appletsrc` I see various stuff. Can you explain a little the idea behind those?  
 
- _**A:**_ Config is organized based on `Containments` (eg `[Containments][1]`). Each of those have a number to distuish one from the other and each one also has different blocks of options. That's where `applets` come in to play and each `Containment` has it's applets (usually one - `[Containments][1][Applets][2]`).  So it goes like:  
+ _**A:**_ Config is organized based on `Containments` (eg `[Containments][1]`). Each of those have a number to distiguish one from the other and each one also has different blocks of options. That's where `applets` come in to play and each `Containment` has it's applets (usually one - `[Containments][1][Applets][2]`).  So it goes like:  
+
  `[Containments][NumberOfContainemt][Applets][NumberOf_Applet]`  
 
 Now, applet-2 maybe a series of launchers, a Plasma Widget, anything. Each and every applet also has multiple blocks of configuration. A block might be for generic _applet_ configuration (eg `[Containments][1][Applets][2]`) or about some more specific options (eg `[Containments][1][Applets][2][Configuration][General]`).
