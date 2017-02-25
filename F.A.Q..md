@@ -45,6 +45,18 @@ Save it under some directory for your scripts, make it executable and from  Syst
   _**A:**_ **Latte** is highly configurable. We invite you to explore and configure latte to your pleasure. 👍 
 But some special features are: Visibility, Zoom Effect and Add widgets/plasmoids from Plasma5.
 
+###  _Q: Inside `~/.config/lattedock-appletsrc` I see various stuff. Can you explain a little the idea behind those?  
+
+ _**A:**_ Config is organized based on `Containments` (eg `[Containments][1]`). Each of those have a number to distuish one from the other and each one also has different blocks of options. That's where `applets` come in to play and each `Containment` has it's applets (usually one - `[Containments][1][Applets][2]`).  So it goes like:  
+ `[Containments][NumberOfContainemt][Applets][NumberOf_Applet]`  
+
+Now, applet-2 maybe a series of launchers, a Plasma Widget, anything. Each and every applet also has multiple blocks of configuration. A block might be for generic _applet_ configuration (eg [Containments][1][Applets][2]) or about some more specific options (eg `[Containments][1][Applets][2][Configuration][General]`).
+
+ As you can tell we can't write all about those numerous options, but here is the deal:  
+ You can tweak every applet seperately, you can change the appereance order of applets with `appletOrder=No_of_Applet;No_of_Another`, under `[Containments][1][General]`* , you can manually change the `iconSize` in the same block, if want `shadows`, what the `zoomLevel` has to be and etc. A sample is provided [here](http://pastebin.ca/3772307) to see for your self. 
+
+ *You see; it _contains_ all the other applets and you tweak under _general_ options
+
 ###  _Q: What are some expert configuration options to never mess with?_
 
 ###  _Q: Ok now Latte can't launch. Is there any sample config to restore to?_
@@ -75,10 +87,14 @@ But some special features are: Visibility, Zoom Effect and Add widgets/plasmoids
 
 ###  _Q: I am a complete newbie but I want to help you somehow. What can I do?_
 
+ _**A:**_ As we write this F.A.Q. much help is needed to make **Latte** stable with multiscreen setups. You could clone the
+`multiscreens` branch and report back any issues. Also normal bug reports, reports about problems with specific Plasma or Qt versions, strange desktop behavior or even wishes about new features are all welcome :-)
+
+
 ###  _Q: I know how to program. What can I do?_
 
 ###  _Q: How can I get a crash backtrace ?_
-
+  
   _**A:**_ 
   - Install **ddd**
   - Close Latte's instances by running the command:`killall -9 latte-dock`
