@@ -28,11 +28,11 @@ Save it under some directory for your scripts, make it executable and from  Syst
 
 ###  _Q: Which distributions have packages for it, so to install it via P.M. ?_
 
-  _**A:**_ __openSUSE:__ is our distribution mainly, we are suggest use this [Repository](https://software.opensuse.org/download.html?project=home%3Aaudoban&package=latte-dock)
+  _**A:**_ __openSUSE:__ is our distribution mainly, we recommend this [Repository](https://software.opensuse.org/download.html?project=home%3Aaudoban&package=latte-dock)
 
   __Arch:__ you can install [Latte Dock](https://aur.archlinux.org/packages/latte-dock-git/) with an AUR helper.
 
-  __Gentoo:__ you have to create the kde-misc/latte-dock/ directory under your [custom overlay](https://wiki.gentoo.org/wiki/Custom_repository), `cd` in it and save this [ebuild](https://paste.pound-python.org/show/yj03fyrzSfZlDNNiwKTY/) as latte-dock-9999.ebuild in there.
+  __Gentoo:__ you have to create the kde-misc/latte-dock/ directory under your [custom overlay](https://wiki.gentoo.org/wiki/Custom_repository), `cd` in it and save this [ebuild](https://paste.pound-python.org/show/yj03fyrzSfZlDNNiwKTY/) as latte-dock-9999.ebuild in there. Run `ebuild latte-dock-9999.ebuild manifest` and emerge as usual.
 
 ###  _Q: Where is the configuration(s) stored?_
 
