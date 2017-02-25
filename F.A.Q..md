@@ -25,7 +25,9 @@ If you are running Gentoo, you have to create the kde-misc/latte-dock/ directory
 `cat ~/.config/lattedock-appletsrc`
 `cat ~/.config/lattedockrc`
 
-* **Q:** What are some basic configuration options (-i.e position, height, visibility)
+* **Q:** What are some basic configuration options?
+  **A:** **Latte** is highly configurable. We invite you to explore and configure latte to your pleasure. 👍 
+But some special features are: Visibility, Zoom Effect and Add widgets/plasmoids from Plasma5.
 
 * **Q:** What are some expert configuration options to never mess with?
 
@@ -41,11 +43,11 @@ If you are running Gentoo, you have to create the kde-misc/latte-dock/ directory
 
 * **Q:** Can you also create an effect to put the icon on fire when clicked?!?
 
-* **Q:** How can someone shutdow *any* effect, so the icons do absolutelly nothing when clicked?
+* **Q:** How can someone shutdown *any* effect, so the icons do absolutely nothing when clicked?
 
 * **Q:** So far so good, but wayland is the future. What the plans are on this?
 
-* **Q:** When support for wayland is provided, will Latte Dock remove it's automagical dependency of X11?
+* **Q:** When support for wayland is provided, will Latte Dock remove it's auto magical dependency of X11?
 
 * **Q:** As of writing this F.A.Q. , what is the problem with Qt5.8?
 
@@ -57,4 +59,4 @@ If you are running Gentoo, you have to create the kde-misc/latte-dock/ directory
 
 * **Q:** I am a complete newbie but I want to help you somehow. What can I do?
 
-* **Q:** I know how to programm. What can I do?
+* **Q:** I know how to program. What can I do?
