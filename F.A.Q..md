@@ -62,8 +62,7 @@ Now, applet-2 maybe a series of launchers, a Plasma Widget, anything. Each and e
 
 ###  _Q: Ok now Latte can't launch. Is there any sample config to restore to?_
 
- _**A:**_ You have been told to take backups. Unfortunatelly unless you post your configuration to get help, little can be done now; just  
- `killall -9 latte-dock`, delete your configuration and restart Latte in order to reconfigure it. A configuration exists [here](http://pastebin.ca/3772307) but it's most likely useless to you.
+ _**A:**_ You have been told to take backups. Unfortunatelly unless you post your configuration to get help, little can be done now; just `killall -9 latte-dock`, delete your configuration and restart Latte in order to reconfigure it. A configuration exists [here](http://pastebin.ca/3772307) but it's most likely useless to you.
 
 ###  _Q: Can I tweak things like Dock's distance from the screen's border?_
 
