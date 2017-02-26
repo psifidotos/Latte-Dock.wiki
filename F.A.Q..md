@@ -43,7 +43,7 @@ Save it under some directory for your scripts, make it executable and from  Syst
 ###  _Q: What are some basic configuration options?_
 
   _**A:**_ **Latte** is highly configurable. We invite you to explore and configure latte to your pleasure. 👍 
-But some special features are: Visibility, Zoom Effect and Add widgets/plasmoids from Plasma5.
+But some special features are: Visibility, Zoom Effect and Add widgets/plasmoids from Plasma5. Backup your configurations before you edit them.
 
 ###  _Q: Inside `~/.config/lattedock-appletsrc` I see various stuff. Can you explain a little the idea behind those?  
 
@@ -58,8 +58,12 @@ Now, applet-2 maybe a series of launchers, a Plasma Widget, anything. Each and e
  *You see, it _contains_ all the other applets and you tweak under _general_ options
 
 ###  _Q: What are some expert configuration options to never mess with?_
+ _**A:**_ None is forbiden, as long as you take _frequent backups_ of your configuration. Use [cron](https://www.cyberciti.biz/faq/how-do-i-add-jobs-to-cron-under-linux-or-unix-oses/) or similar software to automate the procedure and place them in an safe place.
 
 ###  _Q: Ok now Latte can't launch. Is there any sample config to restore to?_
+
+ _**A:**_ You have been told to take backups. Unfortunatelly unless you post your configuration to get help, little can be done now; just  
+ `killall -9 latte-dock`, delete your configuration and restart Latte in order to reconfigure it. A configuration exists [here](http://pastebin.ca/3772307) but it's most likely useless to you.
 
 ###  _Q: Can I tweak things like Dock's distance from the screen's border?_
 
@@ -127,7 +131,7 @@ If what you want to reposition is a whole applet, rather than a launcher in an a
 
 ###  _Q: I added the applet, but it is shown without a shadow like the rest of the icons_  
 
-  _**A:**_ Well, if _any_ applet hasn't a shadow you should either double-check that option `All` is set under Latte Settings -> Appereance, or append `shadows=All` under the proper* containment's `General` settings. 
+  _**A:**_ Well, if an applet (or more) hasn't a shadow, you should either double-check that option `All` is set under Latte Settings -> Appereance, or append `shadows=All` under the proper* containment's `General` settings. 
 
   *That is usually this -> [1]
 
