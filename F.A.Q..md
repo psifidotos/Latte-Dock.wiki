@@ -139,3 +139,14 @@ If what you want to reposition is a whole **applet**, rather than a launcher in 
 ###  _Q: What happens if I drag files on launchers ? ...and about the folder-view, what happens ?_
 
 ###  _Q: Are there known compatibility issues, with some specific graphics driver ?_
+
+  _**A:**_ If you have Intel Graphics and experiment problems with the rendering e.g. pixelated graphics, corrupt text, etc, you can try changing the rendering method 2D from `SNA` to `UXA`.
+
+_/etc/X11/xorg.conf.d/20-intel.conf_
+```
+section "Device"
+   Identifier  "Intel Graphics"
+   Driver      "intel"
+   Option      "AccelMethod"  "uxa"
+EndSection
+```
