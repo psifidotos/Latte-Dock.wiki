@@ -137,7 +137,7 @@ _**A:**_ It's still a long way off for Wayland to replace X11, but it's possible
 
   *That is usually this -> [1]
 
-###  _Q: Latte is a semantic dock ?_
+###  _Q: Is Latte a semantic dock ? what does it mean ?_
 
 ###  _Q: What happens if I drag files on launchers ? ...and about the folder-view, what happens ?_
 
