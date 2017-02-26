@@ -70,7 +70,7 @@ Now, applet-2 maybe a series of launchers, a Plasma Widget, anything. Each and e
 
 ###  _Q: Will drag 'n' drop ever become a way to rearrange misplaced launchers?_
 
- _**A:**_ If you misplaced a launcher (or a whole applet), open `~/.config/lattedock-appletsrc`. Search your launcher and decide where you want to place it. Copy `;file:///usr/share/applications/myapp.desktop` (yes, the semicolon too) and place it after the launcher - and before it's semicolon - you wish. **Be very careful**; Only the last launcher don't need a ; afterwards! So if you are copying your launcher between two others, you have to make sure that both _before and after_ your replaced launcher, a semicolon exists. Let's see an example; let's say you need to copy `transmission-qt` launcher:
+ _**A:**_ If you misplaced a launcher (or a whole applet), open `~/.config/lattedock-appletsrc`. Search your launcher and decide where you want to place it. Copy `;file:///usr/share/applications/myapp.desktop` (yes, the semicolon too) and place it after the launcher - and before it's semicolon - you wish. **Be very careful**; Only the last launcher doesn't need a ; afterwards! So if you are copying your launcher between two others, you have to make sure that both _before and after_ your replaced launcher, a semicolon exists. Let's see an example; let's say you need to copy `transmission-qt` launcher:
 
 `..;file:///usr/share/applications/kchmviewer.desktop;file:transmission-qt;file:....`
 
