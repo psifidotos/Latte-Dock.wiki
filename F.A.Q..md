@@ -70,11 +70,11 @@ Now, applet-2 maybe a series of launchers, a Plasma Widget, anything. Each and e
 
 ###  _Q: Will drag 'n' drop ever become a way to rearrange misplaced launchers?_
 
- _**A:**_ If you misplaced a launcher (or a whole applet), open `~/.config/lattedock-appletsrc`. Search your launcher and decide where you want to place it. Copy `;file:///usr/share/applications/myapp.desktop` (yes, the semicolon too) and place it after the launcher - and before it's semicolon - you wish. **Be very careful**; Only the last launcher doesn't need a semicolor afterwards! So if you are copying your launcher between two others, you have to make sure that both _before and after_ your launcher, a semicolon exists. Let's see an example; let's say you need to copy `transmission-qt` launcher:
+ _**A:**_ If you misplaced a **launcher** (or a whole applet), open `~/.config/lattedock-appletsrc`. Search your launcher and decide where you want to place it. Copy `;file:///usr/share/applications/myapp.desktop` (yes, the semicolon too) and place it after the launcher - and before it's semicolon - you wish. **Be very careful**; Only the last launcher doesn't need a semicolor afterwards! So if you are copying your launcher between two others, you have to make sure that both _before and after_ your launcher, a semicolon exists. Let's see an example; let's say you need to copy `transmission-qt` launcher:
 
 `..;file:///usr/share/applications/kchmviewer.desktop;file:transmission-qt;file:....`
 
-If what you want to reposition is a whole applet, rather than a launcher in an applet, you will find `appletOrder` very usefull. Just note your applet's number and change the order in which applets are written in the previously mentioned option. Have I mentioned to keep a backup before you edit? I did now.
+If what you want to reposition is a whole **applet**, rather than a launcher in an applet, you will find `appletOrder` very usefull. Just note your applet's number and change the order in which applets are written in the previously mentioned option. Have I mentioned to keep a backup before you edit? I did now.
 
 ###  _Q: What effects does Latte Dock provide? Can launchers rotate, shake or dim when clicked?_
 
