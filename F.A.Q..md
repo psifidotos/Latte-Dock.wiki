@@ -34,16 +34,16 @@ Save it under some directory for your scripts, make it executable and from  Syst
 
   __Gentoo:__ you have to create the kde-misc/latte-dock/ directory under your [custom overlay](https://wiki.gentoo.org/wiki/Custom_repository), `cd` in it and save this [ebuild](https://paste.pound-python.org/show/yj03fyrzSfZlDNNiwKTY/) as latte-dock-9999.ebuild in there. Run `ebuild latte-dock-9999.ebuild manifest` and emerge as usual.
 
+###  _Q: What are some basic configuration options?_
+
+  _**A:**_ **Latte** is highly configurable. We invite you to explore and configure latte to your pleasure from the config window. 👍 
+But some special features are: Visibility, Zoom Effect and Add widgets/plasmoids from Plasma5.
+
 ###  _Q: Where is the configuration(s) stored?_
 
   _**A:**_ Be careful!!
 `cat ~/.config/lattedock-appletsrc`
 `cat ~/.config/lattedockrc`
-
-###  _Q: What are some basic configuration options?_
-
-  _**A:**_ **Latte** is highly configurable. We invite you to explore and configure latte to your pleasure. 👍 
-But some special features are: Visibility, Zoom Effect and Add widgets/plasmoids from Plasma5. Backup your configurations before you edit them.
 
 ###  _Q: Inside `~/.config/lattedock-appletsrc` I see various stuff. Can you explain a little the idea behind those?  
 
@@ -82,9 +82,13 @@ If what you want to reposition is a whole **applet**, rather than a launcher in 
 
 ###  _Q: How can someone shutdown *any* effect, so the icons do absolutely nothing when clicked?_
 
-###  _Q: So far so good, but wayland is the future. What the plans are on this?_
+###  _Q: So far so good, but Wayland is the future. What the plans are on this?_
 
-###  _Q: When support for wayland is provided, will Latte Dock remove it's auto magical dependency of X11?_
+_**A:**_ We plan it for Plasma 5.10, but we are working from now on to offer experimental support
+
+###  _Q: When support for Wayland is provided, will Latte Dock remove it's auto magical dependency of X11?_
+
+_**A:**_ It's still a long way off for Wayland to replace X11, but it's possible to build **Latte** without dependencies X11, however we are still working on supporting Wayland.
 
 ###  _Q: As of writing this F.A.Q. , what is the problem with Qt5.8?_
 
@@ -117,7 +121,6 @@ If what you want to reposition is a whole **applet**, rather than a launcher in 
   - git clone https://github.com/psifidotos/Latte-Dock.git
   - cd Latte-Dock
   - sh install.sh
-
 
 ###  _Q: How to add an "History" applet to Latte-dock ?_  
 
