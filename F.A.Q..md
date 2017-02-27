@@ -97,7 +97,11 @@ _**A:**_ It's still a long way off for Wayland to replace X11, but it's possible
 ###  _Q: As of writing this F.A.Q. , what is the problem with Qt5.8?_
 
  _**A:**_ If you are brave enough to mess with technical details, you may want to look [here](https://github.com/psifidotos/Latte-Dock/issues/183) and [here](https://bugreports.qt.io/browse/QTBUG-59044)
-###  _Q: Is there any other hickup or potential problem I should be careful of?_
+
+###  _Q: Is there any other hickup or potential problem I should be careful of?_  
+
+ _**A:**_ Software as everything else in life, isn't perfect; we constantly try to make a better software and you can help
+us out with this by reporting every possilbe problem you may find. To answer the question though, there isn't a bug serious enough to prevent you from trying **Latte Dock**.
 
 ###  _Q: Are there any hopes and wishes for features from the Plasma upstream?_
 
@@ -109,7 +113,9 @@ _**A:**_ It's still a long way off for Wayland to replace X11, but it's possible
 `multiscreens` branch and report back any issues. Also normal bug reports, reports about problems with specific Plasma or Qt versions, strange desktop behavior or even wishes about new features are all welcome :-)
 
 
-###  _Q: I know how to program. What can I do?_
+###  _Q: I know how to program. What can I do?_  
+
+  _**A:**_ First step is to know what you are after and then to `fork` this repo; after that you can hunt bugs, add new features - or make more stable those already existing. Discuss your changes and if they are good and reasonable enough, we are more than happy for your pull request.
 
 ###  _Q: How can I get a crash backtrace ?_
   
