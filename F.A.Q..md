@@ -77,6 +77,8 @@ Now, applet-2 maybe a series of launchers, a Plasma Widget, anything. Each and e
 If what you want to reposition is a whole **applet**, rather than a launcher in an applet, you will find `appletOrder` very usefull. Just note your applet's number and change the order in which applets are written in the previously mentioned option. Have I mentioned to keep a backup before you edit? I did now.
 
 ###  _Q: What effects does Latte Dock provide? Can launchers rotate, shake or dim when clicked?_
+  
+ _**A:**_ Latte only has the zoom effect and the shadows, but we are very concerned about delivering an excellent user experience.
 
 ###  _Q: Can you also create an effect to put the icon on fire when clicked?!?_
 
