@@ -2,6 +2,8 @@ Frequently Asked Questions
 
 ###  _Q: What is Latte Dock and how it begun?_
 
+  _**A:**_ **Latte Dock** is a dock based on plasma frameworks and a direct successor of [Now Dock](https://github.com/psifidotos/nowdock-panel).
+
 ###  _Q: How Latte Dock (auto)starts and why a widget is provided?_
 
   _**A:**_ **Latte** starts from the menu; there is no need to place the widget on your desktop. It is there for testing purposes. The automatic start can be enabled by double-clicking on autostart icon from `settings:/workspace/session/` and than by clicking on `"Add program"` button.
@@ -94,6 +96,7 @@ _**A:**_ It's still a long way off for Wayland to replace X11, but it's possible
 
 ###  _Q: As of writing this F.A.Q. , what is the problem with Qt5.8?_
 
+ _**A:**_ If you are brave enough to mess with technical details, you may want to look [here](https://github.com/psifidotos/Latte-Dock/issues/183) and [here](https://bugreports.qt.io/browse/QTBUG-59044)
 ###  _Q: Is there any other hickup or potential problem I should be careful of?_
 
 ###  _Q: Are there any hopes and wishes for features from the Plasma upstream?_
