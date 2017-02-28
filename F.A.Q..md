@@ -70,7 +70,7 @@ Now, applet-2 maybe a series of launchers, a Plasma Widget, anything. Each and e
 
 ###  _Q: Can I tweak a launcher's ico or it's command parameteres?_
 
-###  _Q: Can I rearrange misplaced launchers and applets throught the configuration files?_
+###  _Q: Can I rearrange misplaced launchers and applets through the configuration files?_
 
  _**A:**_ If you misplaced a **launcher** (or a whole applet), open `~/.config/lattedock-appletsrc`. Search your launcher and decide where you want to place it. Cut `;file:///usr/share/applications/myapp.desktop` (yes, the semicolon too) and paste it after the launcher - and before it's semicolon - you wish. **Be very careful**; Only the last launcher doesn't need a semicolor afterwards! So if you are copying your launcher between two others, you have to make sure that both _before and after_ your launcher, a semicolon exists. Let's see an example; let's say you need to copy `transmission-qt` launcher:
 
