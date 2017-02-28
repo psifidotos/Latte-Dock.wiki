@@ -47,7 +47,7 @@ But some special features are: Visibility, Zoom Effect and Add widgets/plasmoids
 `cat ~/.config/lattedock-appletsrc`
 `cat ~/.config/lattedockrc`
 
-###  _Q: Inside `~/.config/lattedock-appletsrc` I see various stuff. Can you explain a little the idea behind those?  
+###  _Q: Inside `~/.config/lattedock-appletsrc` I see various stuff. Can you explain a little the idea behind those?_
 
  _**A:**_ Config is organized based on `Containments` (eg `[Containments][1]`). Each of those have a number to distiguish one from the other and each one also has different blocks of options. That's where `applets` come in to play and each `Containment` has it's applets (usually one - `[Containments][1][Applets][2]`).  So it goes like:  
 
@@ -70,7 +70,7 @@ Now, applet-2 maybe a series of launchers, a Plasma Widget, anything. Each and e
 
 ###  _Q: Can I tweak a launcher's ico or it's command parameteres?_
 
-###  _Q: Will drag 'n' drop ever become a way to rearrange misplaced launchers?_
+###  _Q: Can I rearrange misplaced launchers and applets throught the configuration files?_
 
  _**A:**_ If you misplaced a **launcher** (or a whole applet), open `~/.config/lattedock-appletsrc`. Search your launcher and decide where you want to place it. Cut `;file:///usr/share/applications/myapp.desktop` (yes, the semicolon too) and paste it after the launcher - and before it's semicolon - you wish. **Be very careful**; Only the last launcher doesn't need a semicolor afterwards! So if you are copying your launcher between two others, you have to make sure that both _before and after_ your launcher, a semicolon exists. Let's see an example; let's say you need to copy `transmission-qt` launcher:
 
