@@ -2,7 +2,7 @@ Frequently Asked Questions
 
 ###  _Q: What is Latte Dock and how it begun?_
 
-  _**A:**_ **Latte Dock** is a dock based on plasma frameworks and a direct successor of [Now Dock](https://github.com/psifidotos/nowdock-panel).
+  _**A:**_ **Latte Dock** is a dock based on plasma frameworks and a direct successor of [Now Dock](https://github.com/psifidotos/nowdock-panel). **Latte** is the combined effort from the developers of [Now Dock](https://github.com/psifidotos/nowdock-panel) and [Candil Dock](https://github.com/audoban/Candil-Dock)
 
 ###  _Q: How Latte Dock (auto)starts and why a widget is provided?_
 
