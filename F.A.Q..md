@@ -1,4 +1,4 @@
-Frequently Asked Questions
+# Frequently Asked Questions
 
 ###  _Q: What is Latte Dock and how it begun?_
 
@@ -82,9 +82,9 @@ If what you want to reposition is a whole **applet**, rather than a launcher in 
   
  _**A:**_ Latte only has the zoom effect and the shadows, but we are very concerned about delivering an excellent user experience.
 
-###  _Q: Can you also create an effect to put the icon on fire when clicked?!?_
-
 ###  _Q: How can someone shutdown *any* effect, so the icons do absolutely nothing when clicked?_
+
+ _**A:**_ You can disable all animations through **Latte Configuration Window -> Appearance -> Animations -> None**
 
 ###  _Q: So far so good, but Wayland is the future. What the plans are on this?_
 
