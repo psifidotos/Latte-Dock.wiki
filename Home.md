@@ -1,4 +1,4 @@
-![](https://lh4.googleusercontent.com/Q_WVrsvP7fRSvaeCziOLDMmYVG5exyFHFOFhHG08DblHptiix4aAYuVxevWrn8FNw308dM3yM_z-8KA=w1596-h832)
+![](https://lh5.googleusercontent.com/Yw3sE_27SnK9jqGz321lO5jgQPu-mj_NqlZ6sUIlYLHqTIc9PC7vZvA8zFhjLcO31-jnZEFBapX5aFw=w1680-h955)
 
 Welcome to the Latte-Dock wiki!
 
