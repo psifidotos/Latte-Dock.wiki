@@ -32,7 +32,7 @@ Save it under some directory for your scripts, make it executable and from  Syst
 
   __Arch:__ you can install [Latte Dock](https://aur.archlinux.org/packages/latte-dock-git/) with an AUR helper.
 
-  __Gentoo:__ you have to create the kde-misc/latte-dock/ directory under your [custom overlay](https://wiki.gentoo.org/wiki/Custom_repository), `cd` in it and save this [ebuild](https://paste.pound-python.org/show/yj03fyrzSfZlDNNiwKTY/) as latte-dock-9999.ebuild in there. Run `ebuild latte-dock-9999.ebuild manifest` and emerge as usual.
+  __Gentoo:__ you have to create the kde-misc/latte-dock/ directory under your [custom overlay](https://wiki.gentoo.org/wiki/Custom_repository), `cd` in it and save this [ebuild](https://paste.pound-python.org/show/yj03fyrzSfZlDNNiwKTY/) as latte-dock-9999.ebuild in there. Run `ebuild latte-dock-9999.ebuild manifest` and emerge as usual. If you need to work with a specific branch or commit, don't install manually but rather set in the ebuild the variables EGIT_BRANCH="..." or/and EGIT_COMMIT=".." respectively. Read [here](https://devmanual.gentoo.org/eclass-reference/git-r3.eclass/index.html) for details.
 
 ###  _Q: What are some basic configuration options?_
 
@@ -84,6 +84,12 @@ If what you want to reposition is a whole **applet**, rather than a launcher in 
 
  _**A:**_ You can disable all animations through **Latte Configuration Window -> Appearance -> Animations -> None**
 
+###  _Q: I set Animations to "None", but when clicking on an launcher it's icon is momentarily disappeared._
+
+ _**A:**_ That is the default behavior of libtaskmanager and is already reported upstream. No known workaround exists, so if you come up with something, please do [share](https://github.com/psifidotos/Latte-Dock/issues/216) it with us until upstream fixes the issue.  
+
+**EDIT:** A (temporary?) solution is found, but is currently located under `multi2` branch. Checkout this branch untill the fix is merged in `master`.
+
 ###  _Q: So far so good, but Wayland is the future. What the plans are on this?_
 
 _**A:**_ We plan it for Plasma 5.10, but we are working from now on to offer experimental support
@@ -127,9 +133,21 @@ us out with this by reporting every possilbe problem you may find. To answer the
 ###  _Q: How can I install from the current master branch ?_  
 
   __**A:**__ You can easily, download and instal from the last master branch by running a script with commands:
-  - git clone https://github.com/psifidotos/Latte-Dock.git
-  - cd Latte-Dock
-  - sh install.sh
+  - `git clone https://github.com/psifidotos/Latte-Dock.git`
+  - `cd Latte-Dock`
+  - `sh install.sh`
+ The last command might ask for your root password, just before installing.
+
+###  _Q: How can I install from a specific branch ?_  
+
+  __**A:**__  If you wish test some features currently non existing in `master` branch, you have to `checkout` the branch you wish to install. Let's say you need the `multi2` branch:  
+  - `git clone https://github.com/psifidotos/Latte-Dock.git`
+  - `cd Latte-Dock` 
+  - `git pull` 
+  - `git branch multi2`
+  - `git checkout multi2`
+  - `git pull origin multi2`  
+ Compile as usual.
 
 ###  _Q: How to add an "History" applet to Latte-dock ?_  
 
