@@ -1,4 +1,4 @@
-![](https://lh5.googleusercontent.com/Yw3sE_27SnK9jqGz321lO5jgQPu-mj_NqlZ6sUIlYLHqTIc9PC7vZvA8zFhjLcO31-jnZEFBapX5aFw=w1680-h955)
+![-latte icon-](http://i.imgur.com/LLoXdgK.png)
 
 Welcome to the Latte-Dock wiki!
 
