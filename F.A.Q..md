@@ -84,12 +84,6 @@ If what you want to reposition is a whole **applet**, rather than a launcher in 
 
  _**A:**_ You can disable all animations through **Latte Configuration Window -> Appearance -> Animations -> None**
 
-###  _Q: I set Animations to "None", but when clicking on an launcher it's icon is momentarily disappeared._
-
- _**A:**_ That is the default behavior of libtaskmanager and is already reported upstream. No known workaround exists, so if you come up with something, please do [share](https://github.com/psifidotos/Latte-Dock/issues/216) it with us until upstream fixes the issue.  
-
-**EDIT:** A (temporary?) solution is found, but is currently located under `multi2` branch. Checkout this branch untill the fix is merged in `master`.
-
 ###  _Q: So far so good, but Wayland is the future. What the plans are on this?_
 
 _**A:**_ We plan it for Plasma 5.10, but we are working from now on to offer experimental support
