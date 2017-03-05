@@ -86,7 +86,7 @@ If what you want to reposition is a whole **applet**, rather than a launcher in 
 
 ###  _Q: I set Animations to "None", but when clicking on an launcher it's icon is momentarily disappeared._
 
- _**A:**_ This bug is _already_ fixed in current master and will be included in the next (0.6.0) release. So all you have to do `git pull` the latest changes of master, or wait for the stable version if you like so.
+ _**A:**_ This bug is _already_ fixed in current master and will be included in the next (0.6.0) release. So all you have to do is `git pull` the latest changes of master, or wait for the next stable version if you like so.
 
 ###  _Q: So far so good, but Wayland is the future. What the plans are on this?_
 
