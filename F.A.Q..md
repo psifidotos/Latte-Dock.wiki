@@ -166,10 +166,9 @@ us out with this by reporting every possilbe problem you may find. To answer the
 
   *That is usually this -> [1]
 
-###  _Q: What happens if I drag files on launchers ?_
+###  _Q: What happens if I drag 'n' drop files on launchers ?_
 
-  _**A:**_
-- The file is passed as a parameter to the specific application, creating a new instance (eg passing an image to kolourpaint, will open the image with kolourpaint)
+  _**A:**_ The file will be passed as a parameter to the specific application, creating a new instance (eg passing an image to kolourpaint, will open the image with kolourpaint)
 
 ###  _Q: Are there known compatibility issues, with some specific graphics driver ?_
 
