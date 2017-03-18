@@ -64,9 +64,13 @@ Now, applet-2 maybe a series of launchers, a Plasma Widget, anything. Each and e
 
  _**A:**_ You have been told to take backups. Unfortunatelly unless you post your configuration to get help, little can be done now; just `killall -9 latte-dock`, delete your configuration and restart Latte in order to reconfigure it. A configuration exists [here](http://pastebin.ca/3772307) but it's most likely useless to you.
 
-###  _Q: Can I tweak things like Dock's distance from the screen's border?_
+###  _Q: Can I tweak things like Dock's distance from the screen's border?_  
 
-###  _Q: Can I tweak a launcher's ico or it's command parameteres?_
+ _**A:**_ You can minimize the distance, but not directly tweak it. Go to Latte Setting -> Tweaks and select "Shrink thickness margins"
+
+###  _Q: Can I tweak a launcher's ico or it's command parameteres?_  
+
+ _**A:**_ Unfortunatelly no, as of version 0.5.91 this and/or custom launchers are not possible.
 
 ###  _Q: Can I rearrange misplaced launchers and applets through the configuration files?_
 
