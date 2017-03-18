@@ -171,8 +171,9 @@ us out with this by reporting every possilbe problem you may find. To answer the
 Latte can therefore be considered a dock semantics, as it allows you to manage launchers on the basis of pre-defined user's activities
 
 ###  _Q: What happens if I drag files on launchers ? ...and about the folder-view, what happens ?_
-  _**A:**_ Happens that the file is passed as a parameter to the affected application, creating a new instance (eg passing a imagine to kolourpaint's launcher will open the application with the passed image)
-  _**A:**_ About the folder-view, from KDE Plasma 5.10 will be allowed to KDE Plasma users, of navigate folders by just hovering the mouse cursor over them by drag and drop
+  _**A:**_
+- Happens that the file is passed as a parameter to the affected application, creating a new instance (eg passing a imagine to kolourpaint's launcher will open the application with the passed image)
+- About the folder-view, from KDE Plasma 5.10 will be allowed to KDE Plasma users, of navigate folders by just hovering the mouse cursor over them by drag and drop
 
 ###  _Q: Are there known compatibility issues, with some specific graphics driver ?_
 
