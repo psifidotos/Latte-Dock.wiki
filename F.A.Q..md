@@ -2,17 +2,23 @@
 
   _**A:**_ **Latte Dock** is a dock based on plasma frameworks and a direct successor of [Now Dock](https://github.com/psifidotos/nowdock-panel). **Latte** is the combined effort from the developers of [Now Dock](https://github.com/psifidotos/nowdock-panel) and [Candil Dock](https://github.com/audoban/Candil-Dock)
 
+###  _Q: How can I add launchers?_
+
+  _**A:**_ The easiest and memory efficient way is to drag n' drop them on the taskmanager (this is the area that dots and lines are shown under running windows).
+
+_Hint:_ You can add them also outside the taskmanager but that creates  animation issues for size<64px and it is memory hungry.
+
+###  _Q: How can I add applets?_
+
+  _**A:**_ right click on you **Plasma destkop -> Add Widgets**. From the plasma widgets explorer drag n' drop any widget you want onto your Latte dock
+
+###  _Q: How can I move/remove applets?_
+
+  _**A:**_  you should go to **editing mode** (this is when the settings window is shown) and then you can drag any applet you want to be plased else where. At the same point you can also remove it by right clicking on it or by pressing the [X] button and the tooltip above the applet.
+
 ###  _Q: How Latte Dock (auto)starts and why a widget is provided?_
 
-  _**A:**_ **Latte** starts from the menu; there is no need to place the widget on your desktop. It is there for testing purposes. The automatic start can be enabled by double-clicking on autostart icon from `settings:/workspace/session/` and than by clicking on `"Add program"` button.
-Furthermore, to allow its use, in the only KDE environment, enable the dedicated check box, on `"Advanced"` dialog
-
-###  _Q: Ok I did enable autostart for Latte Dock, but it doesn't work._
-
-  _**A:**_ A quick and dirty workaround is to delete **Latte** from the autostart list of programs and create a shell script to do the job:  
-`#!/bin/sh`  
-`sleep 5 && latte-dock`  
-Save it under some directory for your scripts, make it executable and from  System settings-> Workspace -> Startup and shutdown -> Autostart -> Add script -> choose your script. 
+  _**A:**_ **Latte** starts from the menu; there is no need to place the widget on your desktop. It is there for testing purposes. The automatic start can be enabled through **Settings Window -> Tweaks**.
 
 ###  _Q: Did any other dock inspire you? How Latte Dock compares to other docks?_
 
@@ -20,7 +26,7 @@ Save it under some directory for your scripts, make it executable and from  Syst
 
 ###  _Q: What technology/programming language does it make use of?_
 
-  _**A:**_ **Latte** is mostly written on **Qt/QML** and **C++14**, but this project would not be possible without [**KDE Frameworks5**](https://api.kde.org/frameworks/index.html).
+  _**A:**_ **Latte** is mostly written on **Qt/QML** and **C++14**, but this project would not be possible without [**KDE Frameworks 5**](https://api.kde.org/frameworks/index.html).
 
 ###  _Q: Ok, you convinced me to try it! How can I install it and which are it's dependencies?_
 
@@ -66,11 +72,11 @@ Now, applet-2 maybe a series of launchers, a Plasma Widget, anything. Each and e
 
 ###  _Q: Can I tweak things like Dock's distance from the screen's border?_  
 
- _**A:**_ You can minimize the distance, but not directly tweak it. Go to Latte Setting -> Tweaks and select "Shrink thickness margins"
+ _**A:**_ You can minimize the distance, but not directly tweak it. Go to **Latte Setting -> Tweaks** and select **Shrink thickness margins**
 
 ###  _Q: Can I tweak a launcher's ico or it's command parameteres?_  
 
- _**A:**_ Unfortunatelly no, as of version 0.5.91 this and/or custom launchers are not possible.
+ _**A:**_ You could set it up at you plasma environment and drag n' drop it onto your Latte dock
 
 ###  _Q: Can I rearrange misplaced launchers and applets through the configuration files?_
 
@@ -87,6 +93,10 @@ If what you want to reposition is a whole **applet**, rather than a launcher in 
 ###  _Q: How can someone shutdown *any* effect, so the icons do absolutely nothing when clicked?_
 
  _**A:**_ You can disable all animations through **Latte Configuration Window -> Appearance -> Animations -> None**
+
+###  _Q: Launchers are disappearing before the relevant window is shown even though they shouldnt._
+
+ _**A:**_ We know but this behavior is provided by **plasma libtaskmanager**. You can read more at: [Latte Issue #72](https://github.com/psifidotos/Latte-Dock/issues/72), [kde bug report](https://bugs.kde.org/show_bug.cgi?id=368386)
 
 ###  _Q: I set Animations to "None", but when clicking on an launcher it's icon is momentarily disappeared._
 
@@ -111,7 +121,11 @@ us out with this by reporting every possilbe problem you may find. To answer the
 
 ###  _Q: Are there any hopes and wishes for features from the Plasma upstream?_
 
+ _**A:**_ The most important feature needed from KWin in wayland is the distrors to provide access at kwayland's priviliged apis _(and/or)_ for the users, a confirmation from them that Latte requests such apis
+
 ###  _Q: How often new versions will be released and what are your plans?_
+
+ _**A:**_ The first priority to release a stable version is for all the needed features to have been implemented and no major crashes to appear. So we try to keep the schedule but on the other hand _it will be ready when it is ready_.
 
 ###  _Q: I am a complete newbie but I want to help you somehow. What can I do?_
 
@@ -162,9 +176,7 @@ us out with this by reporting every possilbe problem you may find. To answer the
 
 ###  _Q: I added the applet, but it is shown without a shadow like the rest of the icons_  
 
-  _**A:**_ Well, if an applet (or more) hasn't a shadow, you should either double-check that option `All` is set under Latte Settings -> Appereance, or append `shadows=All` under the proper* containment's `General` settings. 
-
-  *That is usually this -> [1]
+  _**A:**_ Well, if an applet (or more) hasn't a shadow, you should either double-check that option `All` is set under **Latte Settings -> Appearance**
 
 ###  _Q: What happens if I drag 'n' drop files on launchers ?_
 
