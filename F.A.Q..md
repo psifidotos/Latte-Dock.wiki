@@ -64,7 +64,17 @@ Now, applet-2 maybe a series of launchers, a Plasma Widget, anything. Each and e
  *You see, it _contains_ all the other applets and you tweak under _general_ options
 
 ###  _Q: What are some expert configuration options to never mess with?_
+
  _**A:**_ None is forbiden, as long as you take _frequent backups_ of your configuration. Use [cron](https://www.cyberciti.biz/faq/how-do-i-add-jobs-to-cron-under-linux-or-unix-oses/) or similar software to automate the procedure and place them in an safe place.
+
+###  _Q: Can I use my **super key** to open the app launcher?_
+
+ _**A:**_ of course you can but you will need to add at your `.config/kwinrc` file the following code:
+
+```
+[ModifierOnlyShortcuts]
+Meta=org.kde.lattedock,/Latte,org.kde.LatteDock,activateLauncherMenu
+```
 
 ###  _Q: Ok now Latte can't launch. Is there any sample config to restore to?_
 
