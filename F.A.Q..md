@@ -153,8 +153,9 @@ us out with this by reporting every possilbe problem you may find. To answer the
   - Install **ddd**
   - Close Latte's instances by running the command:`killall -9 latte-dock`
   - Run on the terminal, the command: `ddd --gdb --debugger latte-dock` or for the advanced debug mode: `ddd --gdb --debugger latte-dock --debug --with-window --graphics --mask`
-  - Use 'start' in the console for start latte-dock.
-  - Use 'continue' if it stops on breakpoints.
+  - Once ddd is running, in console:
+    - Use `start` for start latte-dock.
+    - Use `continue` if it stops on breakpoints.
   - When it crashes, click `status` from the ddd's menu and then select `backtrace`
   - By reporting the backtrace to the developers, it might be useful in order to solve the issue
 
