@@ -69,12 +69,20 @@ Now, applet-2 maybe a series of launchers, a Plasma Widget, anything. Each and e
 
 ###  _Q: Can I use my **super key** to open the app launcher?_
 
- _**A:**_ of course you can but you will need to add at your `.config/kwinrc` file the following code:
+ _**A1:**_ of course you can but you will need to add at your `.config/kwinrc` file the following code:
 
 ```
 [ModifierOnlyShortcuts]
 Meta=org.kde.lattedock,/Latte,org.kde.LatteDock,activateLauncherMenu
 ```
+
+ _**A2:**_  alternativily you can run command:
+
+```
+echo -e "\n[ModifierOnlyShortcuts]\nMeta=org.kde.lattedock,/Latte,org.kde.LatteDock,activateLauncherMenu" >> .config/kwinrc
+```
+and afterwards re-login
+
 
 ###  _Q: Ok now Latte can't launch. Is there any sample config to restore to?_
 
