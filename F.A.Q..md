@@ -38,7 +38,7 @@ _Hint:_ You can add them also outside the taskmanager but that creates  animatio
 
   __Arch:__ you can install [Latte Dock](https://aur.archlinux.org/packages/latte-dock-git/) with an AUR helper.
 
-  __Gentoo:__ you have to create the kde-misc/latte-dock/ directory under your [custom overlay](https://wiki.gentoo.org/wiki/Custom_repository), `cd` in it and save this [ebuild](https://paste.pound-python.org/show/yj03fyrzSfZlDNNiwKTY/) as latte-dock-9999.ebuild in there. Run `ebuild latte-dock-9999.ebuild manifest` and emerge as usual. If you need to work with a specific branch or commit, don't install manually but rather set in the ebuild the variables EGIT_BRANCH="..." or/and EGIT_COMMIT=".." respectively. Read [here](https://devmanual.gentoo.org/eclass-reference/git-r3.eclass/index.html) for details.
+  __Gentoo:__ Latte Dock is in the portage, as `kde-misc/latte-dock`. If you need the live (git master), unmask the 9999 ebuild and emerge as usual (may be unstable).
 
 ###  _Q: What are some basic configuration options?_
 
