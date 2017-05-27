@@ -34,7 +34,7 @@ _Hint:_ You can add them also outside the taskmanager but that creates  animatio
 
 ###  _Q: Which distributions have packages for it, so to install it via P.M. ?_
 
-  _**A:**_ Please read at the bottom of [Latte Dock Main Page](https://github.com/psifidotos/Latte-Dock) the Repositories section.
+  _**A:**_ Please read at the bottom of [Latte Dock Main Page](https://github.com/psifidotos/Latte-Dock) the [Repositories](https://github.com/psifidotos/Latte-Dock#from-repositories) section.
 
 ###  _Q: What are some basic configuration options?_
 
