@@ -30,15 +30,11 @@ _Hint:_ You can add them also outside the taskmanager but that creates  animatio
 
 ###  _Q: Ok, you convinced me to try it! How can I install it and which are it's dependencies?_
 
-  _**A:**_, Download the sources and build **Latte** also remember install the dependencies. Please read [README](https://github.com/psifidotos/Latte-Dock/blob/master/README.md) and [INSTALLATION](https://github.com/psifidotos/Latte-Dock/blob/master/INSTALLATION.md). But if you have problems or doubts you can [ask us](https://github.com/psifidotos/Latte-Dock/issues/203). 
+  _**A:**_ Download the sources and build **Latte** also remember install the dependencies. Please read [README](https://github.com/psifidotos/Latte-Dock/blob/master/README.md) and [INSTALLATION](https://github.com/psifidotos/Latte-Dock/blob/master/INSTALLATION.md). But if you have problems or doubts you can [ask us](https://github.com/psifidotos/Latte-Dock/issues/203). 
 
 ###  _Q: Which distributions have packages for it, so to install it via P.M. ?_
 
-  _**A:**_ __openSUSE:__ is our distribution mainly, we recommend this [Repository](https://software.opensuse.org/download.html?project=home%3Aaudoban&package=latte-dock)
-
-  __Arch:__ you can install [Latte Dock](https://aur.archlinux.org/packages/latte-dock-git/) with an AUR helper.
-
-  __Gentoo:__ Latte Dock is in the portage, as `kde-misc/latte-dock`. If you need the live (git master), unmask the 9999 ebuild and emerge as usual (may be unstable).
+  _**A:**_ Please read at the bottom of [Latte Dock Main Page](https://github.com/psifidotos/Latte-Dock) the Repositories section.
 
 ###  _Q: What are some basic configuration options?_
 
