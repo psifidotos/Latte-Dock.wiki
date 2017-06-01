@@ -203,3 +203,6 @@ section "Device"
    Option      "AccelMethod"  "uxa"
 EndSection
 ```
+###  _Q: My Dock don't show anymore when i activate the auto-hide or the dodge window feature_
+
+  _**A:**_ Apparently some features from plasma can hinder the dock's ability to show itself when touching the screen border. Plasma 5.10 added the option to execute actions on swiping over a border on a touch screen. You can find this option in the system preferences under: Desktop behavior > Touch screen. If you have your dock on the same border a touch gesture is activated the dock may not be able to show itself. Try deactivating the gesture on that border, then close and restart your session and check if the problem was fixed.
