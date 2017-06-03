@@ -88,6 +88,10 @@ and afterwards re-login
 
  _**A:**_ You can minimize the distance, but not directly tweak it. Go to **Latte Setting -> Tweaks** and select **Shrink thickness margins**
 
+###  _Q: Are there preloaded layouts for Latte v0.6?_  
+
+ _**A:**_ In Latte v0.7 the layouts have been added by default in Appearance page. For previous v0.6 the users can use [Preloaded Layouts](https://github.com/psifidotos/Latte-Dock/files/888568/MyProfiles.zip) file, that contains four of the most used layouts _(Default, Unity, Plasma, Favourite)_
+
 ###  _Q: Can I tweak a launcher's ico or it's command parameteres?_  
 
  _**A:**_ You could set it up at you plasma environment and drag n' drop it onto your Latte dock
