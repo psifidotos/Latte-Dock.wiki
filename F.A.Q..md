@@ -72,13 +72,18 @@ Now, applet-2 maybe a series of launchers, a Plasma Widget, anything. Each and e
 Meta=org.kde.lattedock,/Latte,org.kde.LatteDock,activateLauncherMenu
 ```
 
- _**A2:**_  alternativily you can run command:
+Then reload KWin with:
 
 ```
-echo -e "\n[ModifierOnlyShortcuts]\nMeta=org.kde.lattedock,/Latte,org.kde.LatteDock,activateLauncherMenu" >> .config/kwinrc
+qdbus org.kde.KWin /KWin reconfigure
 ```
-and afterwards re-login
 
+ _**A2:**_  alternativily you can run commands:
+
+```
+kwriteconfig5 --file ~/.config/kwinrc --group ModifierOnlyShortcuts --key Meta "org.kde.lattedock,/Latte,org.kde.LatteDock,activateLauncherMenu"
+qdbus org.kde.KWin /KWin reconfigure
+```
 
 ###  _Q: Ok now Latte can't launch. Is there any sample config to restore to?_
 
