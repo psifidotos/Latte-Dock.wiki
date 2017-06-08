@@ -125,6 +125,14 @@ If what you want to reposition is a whole **applet**, rather than a launcher in 
 
  _**A:**_ This bug is _already_ fixed in current master and will be included in the next (0.6.0) release. So all you have to do is `git pull` the latest changes of master, or wait for the next stable version if you like so.
 
+###  Q: Some applets in my dock are shown too small from _Plasma 5.10_ and beyond, can I fix this?
+
+_**A:**_ In Plasma 5.10, the plasma developers decided that the applets in the panels should have a maximum size that they shouldnt overcome. You can change this at plasma `systemsettings -> Icons -> Advanced -> Panel ->` **set a size of 256px.**
+
+###  Q: My left dock behaves strangely from _Plasma 5.10_ and beyond, can I fix this?
+
+_**A:**_ In Plasma 5.10, the kwin developers introduced the gestures functionality for touch screens which is enabled by default for all systems. You can disable it through plasma `systemsettings -> Workspace Behavior -> Touchscreen`.
+
 ###  _Q: So far so good, but Wayland is the future. What the plans are on this?_
 
 _**A:**_ We plan it for Plasma 5.10, but we are working from now on to offer experimental support
