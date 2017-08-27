@@ -63,6 +63,14 @@ Now, applet-2 maybe a series of launchers, a Plasma Widget, anything. Each and e
 
  _**A:**_ None is forbiden, as long as you take _frequent backups_ of your configuration. Use [cron](https://www.cyberciti.biz/faq/how-do-i-add-jobs-to-cron-under-linux-or-unix-oses/) or similar software to automate the procedure and place them in an safe place.
 
+###  _Q: How can I enable the Latte Global Shortcuts?_
+
+ _**A:**_ In most cases you need to go at `plasma systemsettings -> Global Shortcuts -> Latte Dock` and enable what shortcuts you need.
+
+   - **Super+No**: activate a task
+   - **Super+Ctrl+No**: a new instance for a task
+   - **Super+`**: show a hidden dock
+
 ###  _Q: Can I use my **super key** to open the app launcher?_
 
  _**A1:**_ of course you can but you will need to add at your `.config/kwinrc` file the following code:
