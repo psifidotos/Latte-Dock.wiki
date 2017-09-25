@@ -32,6 +32,10 @@ _Hint:_ You can add them also outside the taskmanager but that creates  animatio
 
   _**A:**_ Download the sources and build **Latte** also remember install the dependencies. Please read [README](https://github.com/psifidotos/Latte-Dock/blob/master/README.md) and [INSTALLATION](https://github.com/psifidotos/Latte-Dock/blob/master/INSTALLATION.md). But if you have problems or doubts you can [ask us](https://github.com/psifidotos/Latte-Dock/issues/203). 
 
+###  _Q: My left dock is not appearing, what is the problem ?_
+
+  _**A:**_ Try to disable all touch gestures from plasma system settings
+
 ###  _Q: Which distributions have packages for it, so to install it via P.M. ?_
 
   _**A:**_ Please read at the bottom of [Latte Dock Main Page](https://github.com/psifidotos/Latte-Dock) the [Repositories](https://github.com/psifidotos/Latte-Dock#from-repositories) section.
