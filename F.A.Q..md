@@ -32,10 +32,6 @@ _Hint:_ You can add them also outside the taskmanager but that creates  animatio
 
   _**A:**_ Download the sources and build **Latte** also remember install the dependencies. Please read [README](https://github.com/psifidotos/Latte-Dock/blob/master/README.md) and [INSTALLATION](https://github.com/psifidotos/Latte-Dock/blob/master/INSTALLATION.md). But if you have problems or doubts you can [ask us](https://github.com/psifidotos/Latte-Dock/issues/203). 
 
-###  _Q: My left dock is not appearing, what is the problem ?_
-
-  _**A:**_ Try to disable all touch gestures from plasma system settings and relogin to your plasma session afterwards.
-
 ###  _Q: Which distributions have packages for it, so to install it via P.M. ?_
 
   _**A:**_ Please read at the bottom of [Latte Dock Main Page](https://github.com/psifidotos/Latte-Dock) the [Repositories](https://github.com/psifidotos/Latte-Dock#from-repositories) section.
@@ -143,7 +139,7 @@ _**A:**_ In Plasma 5.10, the plasma developers decided that the applets in the p
 
 ###  Q: My left dock behaves strangely from _Plasma 5.10_ and beyond, can I fix this?
 
-_**A:**_ In Plasma 5.10, the kwin developers introduced the gestures functionality for touch screens which is enabled by default for all systems. You can disable it through plasma `systemsettings -> Workspace Behavior -> Touchscreen`.
+_**A:**_ In Plasma 5.10, the kwin developers introduced the gestures functionality for touch screens which is enabled by default for all systems. You can disable it through plasma `systemsettings -> Workspace Behavior -> Touchscreen`. Relogin your plasma session if the change doesnt take effect immediately.
 
 ###  _Q: So far so good, but Wayland is the future. What the plans are on this?_
 
