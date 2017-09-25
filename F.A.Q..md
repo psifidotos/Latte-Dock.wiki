@@ -34,7 +34,7 @@ _Hint:_ You can add them also outside the taskmanager but that creates  animatio
 
 ###  _Q: My left dock is not appearing, what is the problem ?_
 
-  _**A:**_ Try to disable all touch gestures from plasma system settings
+  _**A:**_ Try to disable all touch gestures from plasma system settings and relogin to your plasma session afterwards.
 
 ###  _Q: Which distributions have packages for it, so to install it via P.M. ?_
 
