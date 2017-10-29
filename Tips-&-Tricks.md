@@ -20,3 +20,17 @@ _e.g._ `env XDG_CURRENT_DESKTOP=unity /home/john/bin/Telegram/Telegram -- %u`
 
   _**A:**_
   - This is a known issue and the procedure is explained here [#676](https://github.com/psifidotos/Latte-Dock/issues/676)
+
+
+###  _Q: How to provide uniformity for active applets (same active line) across all my docks?_  
+
+  _**A:**_ Plasma uses the `tabbar.svg` file in order to provide how an active applet would look like. This file is located at your `theme directory/widgets/tabbar.svg`. So if the user wants to use the same line (color and thickness) found at Latte Tasks plasmoid to its applets also and the same time not messing with some lines shown at top and some at the bottom he can try the following:
+
+1. Go to `theme directory/widgets/` and rename `tabbar.svg` to `tabbar.svg.old`
+2. execute at command line `kbuildsycoca5 --noincremental` to update your cache
+3. restart Latte
+4. go to `Tweaks -> Active Applet Indicator -> Everywhere`
+
+this way you will be able to have the same active line for all your applets and tasks and one which is animated also ;)
+
+
