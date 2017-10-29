@@ -33,4 +33,5 @@ _e.g._ `env XDG_CURRENT_DESKTOP=unity /home/john/bin/Telegram/Telegram -- %u`
 
 this way you will be able to have the same active line for all your applets and tasks and one which is animated also ;)
 
-
+example:
+![](https://thumbs.gfycat.com/LeftGiganticDaddylonglegs-size_restricted.gif)
