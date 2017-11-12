@@ -12,9 +12,13 @@ _Hint:_ You can add them also outside the taskmanager but that creates  animatio
 
   _**A:**_ right click on your **Plasma destkop -> Add Widgets**. From the plasma widgets explorer drag n' drop any widget you want onto your Latte dock
 
+###  _Q: How can I enable _Edit Mode_ in Latte?_  
+
+  _**A:**_ In **_Edit Mode_** the user can remove applets, change their ordering and access advanced settings in various areas. To enable it the user just has to show the **Latte Settings Window**.
+
 ###  _Q: How can I move/remove applets?_
 
-  _**A:**_  you should go to **editing mode** (this is when the settings window is shown) and then you can drag any applet you want to be plased else where. At the same point you can also remove it by right clicking on it or by pressing the [X] button and the tooltip above the applet.
+  _**A:**_  you should go to **Edit Mode** (this is when the settings window is shown) and then you can drag any applet you want to be plased else where. At the same point you can also remove it by right clicking on it or by pressing the [X] button and the tooltip above the applet.
 
 ###  _Q: How Latte Dock (auto)starts and why a widget is provided?_
 
