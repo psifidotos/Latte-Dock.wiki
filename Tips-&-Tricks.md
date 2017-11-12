@@ -1,5 +1,3 @@
-----  tips and tricks for Latte ----
-
 ###  _Q: How to make Telegram indicators work with Latte?_  
 
   _**A:**_ you need the **libunity9** package installed and in Telegram desktop file at the command section: `env XDG_CURRENT_DESKTOP=unity`
