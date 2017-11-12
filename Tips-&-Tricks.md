@@ -38,9 +38,9 @@ this way you will be able to have the same active line for all your applets and 
 ###  _Q: How can I activate the **Internal Tasks Separator** ?_  
 
   _**A:**_ 
-1. Activate [Edit Mode](https://github.com/psifidotos/Latte-Dock/wiki/F.A.Q.#q-how-can-i-enable-edit-mode-in-latte)
-2. Rght click on _Tasks Plasmoid_ to show its context menu
-3. Activate the _**Internal Separator**_ through the context menu
+1. activate [Edit Mode](https://github.com/psifidotos/Latte-Dock/wiki/F.A.Q.#q-how-can-i-enable-edit-mode-in-latte)
+2. right click on _Tasks Plasmoid_ to show its context menu
+3. activate the _**Internal Separator**_ through the context menu
 
 <p align="center">
 <img src="https://i.imgur.com/FSWWzt1.png" width="650">
