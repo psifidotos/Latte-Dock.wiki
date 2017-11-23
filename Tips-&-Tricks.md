@@ -4,6 +4,14 @@
 
 _e.g._ `env XDG_CURRENT_DESKTOP=unity /home/john/bin/Telegram/Telegram -- %u`
 
+###  _Q: How can I use a plasma taskmanager instead of the one provided by Latte?_  
+
+  _**A:**_  You can follow the steps below:
+1. Disable from `Tweaks` page the `Automatic applet shrinking when it is needed`
+2. Remove the `Latte Tasks` plasmoid from `Tweaks` page
+3. Enable the `Justify alignment`
+4. Set `zoom to 0%` from `Appearance` page _(this is optional, Latte blocks automatically applets that use fillWidth/Height)_
+5. `Drag n' drop any plasma taskmanager` you want onto Latte dock
 
 ###  _Q: How to add an "History" applet to Latte-dock ?_  
 
