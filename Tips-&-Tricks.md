@@ -24,8 +24,7 @@ _e.g._ `env XDG_CURRENT_DESKTOP=unity /home/john/bin/Telegram/Telegram -- %u`
 
 ###  _Q: I've moved Latte-Dock on the left screen side, but when I move the cursor it stays hidden. How can I fix it?_  
 
-  _**A:**_
-  - This is a known issue and the procedure is explained here [#676](https://github.com/psifidotos/Latte-Dock/issues/676)
+  _**A:**_ This is a known issue and the procedure is explained here [#676](https://github.com/psifidotos/Latte-Dock/issues/676)
 
 
 ###  _Q: How to provide uniformity for active applets (same active line) across all my docks with Latte 0.7?_  
