@@ -42,7 +42,7 @@ this way you will be able to have the same active line for all your applets and 
 <img src="https://thumbs.gfycat.com/LeftGiganticDaddylonglegs-size_restricted.gif" width="650">
 </p>
 
-###  _Q: How can I activate the **Internal Tasks Separator** ?_  
+###  _Q: How can I activate the **Internal Tasks Separator**?_  
 
   _**A:**_ 
 1. activate [Edit Mode](https://github.com/psifidotos/Latte-Dock/wiki/F.A.Q.#q-how-can-i-enable-edit-mode-in-latte)
