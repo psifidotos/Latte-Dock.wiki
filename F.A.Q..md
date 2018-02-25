@@ -77,7 +77,7 @@ Now, applet-2 maybe a series of launchers, a Plasma Widget, anything. Each and e
 
 ###  _Q: Can I use my **super key** to open the app launcher?_
 
- _**A1:**_ of course you can but you will need to add at your `.config/kwinrc` file the following code:
+ _**A1:**_ of course you can but you will need to add at your `~/.config/kwinrc` file the following code:
 
 ```
 [ModifierOnlyShortcuts]
