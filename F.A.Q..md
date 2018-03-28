@@ -145,7 +145,8 @@ _**A:**_ In Plasma 5.10, the plasma developers decided that the applets in the p
 
 _**A:**_ In Plasma 5.10, the kwin developers introduced the gestures functionality for touch screens which is enabled by default for all systems. You can disable it through plasma `systemsettings -> Workspace Behavior -> Touchscreen`. Relogin your plasma session if the change doesnt take effect immediately.
 
-Upstream issues that prevent this to be fixed from Latte side are discussed here: https://bugs.kde.org/show_bug.cgi?id=382219
+kwin upstream: https://bugs.kde.org/show_bug.cgi?id=382219
+plasma upstream: https://bugs.kde.org/show_bug.cgi?id=392464
 
 ###  _Q: So far so good, but Wayland is the future. What the plans are on this?_
 
