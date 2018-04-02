@@ -178,23 +178,9 @@ us out with this by reporting every possilbe problem you may find. To answer the
  _**A:**_ As we write this F.A.Q. much help is needed to make **Latte** stable with multiscreen setups. You could clone the
 `multiscreens` branch and report back any issues. Also normal bug reports, reports about problems with specific Plasma or Qt versions, strange desktop behavior or even wishes about new features are all welcome :-)
 
-
 ###  _Q: I know how to program. What can I do?_  
 
   _**A:**_ First step is to know what you are after and then to `fork` this repo; after that you can hunt bugs, add new features - or make more stable those already existing. Discuss your changes and if they are good and reasonable enough, we are more than happy for your pull request.
-
-###  _Q: How can I get a crash backtrace ?_
-  
-  _**A:**_ 
-  - Install **ddd**
-  - Close Latte's instances by running the command:`killall -9 latte-dock`
-  - Run on the terminal, the command: `ddd --gdb --debugger latte-dock` or for the advanced debug mode: `ddd --gdb --debugger latte-dock --debug --with-window --graphics --mask`
-(if this is not working with you, verify you installed gdb or try `ddd --debugger /path/to/gdb latte-dock`)
-  - Once ddd is running, in console:
-    - Use `start` for start latte-dock.
-    - Use `continue` if it stops on breakpoints.
-  - When it crashes, click `status` from the ddd's menu and then select `backtrace`
-  - By reporting the backtrace to the developers, it might be useful in order to solve the issue
 
 ###  _Q: How can I install from the current master branch ?_  
 
