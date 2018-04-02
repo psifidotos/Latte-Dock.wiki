@@ -1,4 +1,4 @@
-_First try to clean your qt cache, #788, [kubuntu bug 1736765](https://bugs.launchpad.net/kubuntu-ppa/+bug/1736765):_
+_First try to clean your qt cache, [#788](https://github.com/psifidotos/Latte-Dock/issues/788), [kubuntu bug 1736765](https://bugs.launchpad.net/kubuntu-ppa/+bug/1736765):_
 
 1. **Close Latte**
 2. **In folder** `~/.cache/lattedock/qmlcache/` **remove everything**
