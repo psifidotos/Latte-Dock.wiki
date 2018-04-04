@@ -167,7 +167,7 @@ _**A:**_ It's still a long way off for Wayland to replace X11, but it's possible
 1. Go to **Plasma System Settings -> Startup and Shutdown -> Autostart**
 2. Choose **Latte Dock** from applications list
 3. Advanced
-4. Autostart only in Plasma
+4. **Autostart only in Plasma**
 
 ###  _Q: Is there any other hickup or potential problem I should be careful of?_  
 
