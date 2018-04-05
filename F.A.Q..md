@@ -1,12 +1,12 @@
-###  _Q: What is Latte Dock and how it begun?_
+###  _Q: What is Latte Dock? How did it begin?_
 
-  _**A:**_ **Latte Dock** is a dock based on plasma frameworks and a direct successor of [Now Dock](https://github.com/psifidotos/nowdock-panel). **Latte** is the combined effort from the developers of [Now Dock](https://github.com/psifidotos/nowdock-panel) and [Candil Dock](https://github.com/audoban/Candil-Dock)
+  _**A:**_ **Latte Dock** is a dock based on plasma frameworks and a direct successor of [Now Dock](https://github.com/psifidotos/nowdock-panel). **Latte** is the combined effort from the developers of [Now Dock](https://github.com/psifidotos/nowdock-panel) and [Candil Dock](https://github.com/audoban/Candil-Dock).
 
 ###  _Q: How can I add launchers?_
 
   _**A:**_ The easiest and memory efficient way is to drag n' drop them on the taskmanager (this is the area that dots and lines are shown under running windows).
 
-_Hint:_ You can add them also outside the taskmanager but that creates  animation issues for size<64px and it is memory hungry.
+_Hint:_ You can add them also outside the taskmanager but that creates animation issues for size <64px and it is memory hungry.
 
 ###  _Q: How can I add applets?_
 
