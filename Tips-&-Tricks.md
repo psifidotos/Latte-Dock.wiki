@@ -56,10 +56,14 @@ this way you will be able to have the same active line for all your applets and 
 
 ###  _Q: Can I have different BorderlessMaximized windows option between different layouts?_  
 
-  _**A:**_ In our development version which will land as version 0.8 there is such choice in the layout files. With this option a user can combine much better Unity and Plasma layouts. The option can be find in the layout files as 
-`disableBordersForMaximizedWindows` in the `LayoutSettings` section. For borderless maximized windows (e.g. Unity layout) the user can set that option to `true` e.g.
+  _**A:**_ Yes, this is possible. First enable this functionality at Latte preferences
 
-```
-[LayoutSettings]
-disableBordersForMaximizedWindows=true
-```
+<p align="center">
+<img src="https://i.imgur.com/vh0rDF6.png" width="650">
+</p>
+
+2. Enable/Disable afterwards this functionality per layout at Latte Layout Settings.
+
+<p align="center">
+<img src="https://i.imgur.com/Q9He6tL.png" width="650">
+</p>
