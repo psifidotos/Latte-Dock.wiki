@@ -40,6 +40,13 @@ _Hint:_ You can add them also outside the taskmanager but that creates animation
 
   _**A:**_ Please read at the bottom of [Latte Dock Main Page](https://github.com/psifidotos/Latte-Dock) the [Repositories](https://github.com/psifidotos/Latte-Dock#from-repositories) section.
 
+###  _Q: After the launcher bouncing animation the window showing isnt smooth?_
+
+  _**A:**_ try the following steps,
+   1. Go to `Plasma System Settings -> Applications -> Launch Feedback -> (disable) Task Manager` animation
+   2. If the problem remains then your application desktop file is might missing the **StartupWMClass** record. For Inkscape that would be: `StartupWMClass=inkscape`
+      you can use the `xprop` program in order to identify correctly that value.
+
 ###  _Q: What are some basic configuration options?_
 
   _**A:**_ **Latte** is highly configurable. We invite you to explore and configure latte to your pleasure from the config window. 👍 
