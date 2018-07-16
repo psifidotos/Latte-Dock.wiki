@@ -54,6 +54,23 @@ this way you will be able to have the same active line for all your applets and 
 </p>
 
 
+###  _Q: Can I change the Previews delay in Latte taskmanager?_  
+
+  _**A:**_ You will need to alter your layout text file
+
+1. Close Latte
+2. Open your layout text file from `~/.config/latte`
+3. Try to locate your Latte plasmoid settings. Fast way to do this, search for `isInLatteDock=true` text
+4. the following text sets previews delay to 150ms. Take note that this is the lowest value that can be set and work correctly.
+5. Open Latte
+
+e.g.
+```
+[Containments][13][Applets][68][Configuration][General]
+isInLatteDock=true
+previewsDelay=150
+```
+
 ###  _Q: Can I have different BorderlessMaximized windows option between different layouts?_  
 
   _**A:**_ Yes, this is possible. First enable this functionality at Latte preferences
