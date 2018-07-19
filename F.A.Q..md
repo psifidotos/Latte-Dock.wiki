@@ -104,6 +104,14 @@ kwriteconfig5 --file ~/.config/kwinrc --group ModifierOnlyShortcuts --key Meta "
 qdbus org.kde.KWin /KWin reconfigure
 ```
 
+###  _Q: Latte v0.8 deactivates **Borderless Maximized** Windows from Active Window Control plasmoid, what can I do ?_
+
+ _**A:**_ Latte v0.8 supports **BorderLess Maximized** Windows per layout simultaneously. In order for this to work it had to support that feature internally. You can try the following:
+
+1. Disable **BorderLess Maximized** Windows from "**Active Window Control**"
+2. Go to Latte Settings -> Layouts -> Choose tab (Preferences) and enable "**Support borderless maximized windows in different layouts**"
+3. Return to your layouts and a new column called **"Borderless**" must have been added, add a check mark in that column for the layout you want that feature and click **Apply**
+
 ###  _Q: Ok now Latte can't launch. Is there any sample config to restore to?_
 
  _**A:**_ You have been told to take backups. Unfortunatelly unless you post your configuration to get help, little can be done now; just `killall -9 latte-dock`, delete your configuration and restart Latte in order to reconfigure it. A configuration exists [here](http://pastebin.ca/3772307) but it's most likely useless to you.
