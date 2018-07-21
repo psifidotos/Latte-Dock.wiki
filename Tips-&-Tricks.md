@@ -71,6 +71,18 @@ isInLatteDock=true
 previewsDelay=150
 ```
 
+###  _Q: Can I disable **Unified Global Shortcuts** feature introduced with v0.8?_  
+
+  _**A:**_ If you want Latte to trigger activation/new instance global shortcuts only for Latte plasmoid this is possible from v0.8.1 by disabling parameter `unifiedGlobalShortcuts` at file `~/.config/lattedockrc`
+
+e.g.
+```
+[UniversalSettings]
+...
+unifiedGlobalShortcuts=false
+...
+```
+
 ###  _Q: Can I have different BorderlessMaximized windows option between different layouts?_  
 
   _**A:**_ Yes, this is possible. First enable this functionality at Latte preferences
