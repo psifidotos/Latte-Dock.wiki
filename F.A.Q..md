@@ -20,7 +20,7 @@ _Hint:_ You can add them also outside the taskmanager but that creates animation
 
   _**A:**_  you should go to **Edit Mode** (this is when the settings window is shown) and then you can drag any applet you want to be plased else where. At the same point you can also remove it by right clicking on it or by pressing the [X] button and the tooltip above the applet.
 
-### _Q: Can I disable parabolic effect for specific applet?
+###  _Q: Can I disable parabolic effect for specific applet?_
 
   _**A:**_ you should go to **Edit Mode** (this is when the settings window is shown) and hover afterwards the specific applet. Its tooltip contains a locker icon that you can use to disable parabolic effect for that applet.
 
