@@ -13,7 +13,7 @@ _e.g._ `env XDG_CURRENT_DESKTOP=unity /home/john/bin/Telegram/Telegram -- %u`
 4. Set `zoom to 0%` from `Appearance` page _(this is optional, Latte blocks automatically applets that use fillWidth/Height)_
 5. `Drag n' drop any plasma taskmanager` you want onto Latte dock
 
-###  _Q: How to add an "History" applet to Latte-dock ?_  
+###  _Q: How to add a "History" applet to Latte-dock ?_  
 
   _**A:**_
   - Create a folder
