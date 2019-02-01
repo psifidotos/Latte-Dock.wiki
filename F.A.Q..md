@@ -24,6 +24,18 @@ _Hint:_ You can add them also outside the taskmanager but that creates animation
 
   _**A:**_ you should go to **Edit Mode** (this is when the settings window is shown) and hover afterwards the specific applet. Its tooltip contains a locker icon that you can use to disable parabolic effect for that applet.
 
+###  _Q: My launcher and its window are not associated correctly OR my launcher is using a low-resolution icon?_
+
+  _**A:**_ That issue means that plasma libtaskmanager has not associated correctly your launcher and app windows with the relevant desktop file. Plasma is trying to be smart enough in order to identify correctly which desktop files are associated to specific windows but there are cases that it fails. Best way to solve this is to check the `StartupWMClass` record in the desktop file. That record should point at the proper `WM_CLASS` record at all times. For example even though Latte desktop file is called `org.kde.latte-dock.desktop` its `StartupWMClass` is `lattedock`. In order to identify correctly the `StartupWMClass` for an application you can use `xprop` to do so.
+
+**Example:**
+1. Run `xprop` in command prompt
+2. Click on the window you are interested in
+3. Locate at the end of the output the record `WM_CLASS(STRING) =`
+4. Add the previous mentioned record in the application desktop file at the `StartupWMClass` field
+
+e.g. for **Gimp 2.10** even though its desktop file is called **gimp.desktop** its `StartupWMClass` is `gimp-2.10` . `StartupWMClass` is not needed to be added for **Gimp** because plasma developers have taken special care to map it properly through `/etc/xdg/taskmanagerrulesrc`.
+
 ###  _Q: How Latte Dock (auto)starts and why a widget is provided?_
 
   _**A:**_ **Latte** starts from the menu; there is no need to place the widget on your desktop. It is there for testing purposes. The automatic start can be enabled through **Settings Window -> Tweaks**.
