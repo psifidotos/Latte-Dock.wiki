@@ -10,7 +10,7 @@ _Hint:_ You can add them also outside the taskmanager but that creates animation
 
 ###  _Q: How can I add applets?_
 
-  _**A:**_ right click on your **Plasma destkop -> Add Widgets**. From the plasma widgets explorer drag n' drop any widget you want onto your Latte dock
+  _**A:**_ right click on your **Plasma desktop -> Add Widgets**. From the plasma widgets explorer drag n' drop any widget you want onto your Latte dock
 
 ###  _Q: How can I enable _Edit Mode_ in Latte?_  
 
