@@ -18,7 +18,7 @@ _Hint:_ You can add them also outside the taskmanager but that creates animation
 
 ###  _Q: How can I move/remove applets?_
 
-  _**A:**_  you should go to **Edit Mode** (this is when the settings window is shown) and then you can drag any applet you want to be plased else where. At the same point you can also remove it by right clicking on it or by pressing the [X] button and the tooltip above the applet.
+  _**A:**_  you should go to **Edit Mode** (this is when the settings window is shown) and then you can drag any applet you want to be placed else where. At the same point you can also remove it by right clicking on it or by pressing the [X] button and the tooltip above the applet.
 
 ###  _Q: Can I disable parabolic effect for specific applet?_
 
@@ -40,28 +40,28 @@ e.g. for **Gimp 2.10** even though its desktop file is called **gimp.desktop** i
 
   _**A:**_ **Latte** starts from the menu; there is no need to place the widget on your desktop. It is there for testing purposes. The automatic start can be enabled through **Settings Window -> Tweaks**.
 
-###  _Q: Did any other dock inspire you? How Latte Dock compares to other docks?_
+###  _Q: Did any other dock inspire you? How does Latte Dock compare to other docks?_
 
-  _**A:**_ **Latte** have an architecture inspired and based on Plasmashell, but there has also been some inspiration taken from Plank eg: the Visibility modes.
+  _**A:**_ **Latte** has an architecture inspired and based on Plasmashell, but we also took some inspiration from Plank eg: the Visibility modes.
 
 ###  _Q: What technology/programming language does it make use of?_
 
-  _**A:**_ **Latte** is mostly written on **Qt/QML** and **C++14**, but this project would not be possible without [**KDE Frameworks 5**](https://api.kde.org/frameworks/index.html).
+  _**A:**_ **Latte** is mostly written in **Qt/QML** and **C++14**, but this project would not be possible without [**KDE Frameworks 5**](https://api.kde.org/frameworks/index.html).
 
-###  _Q: Ok, you convinced me to try it! How can I install it and which are it's dependencies?_
+###  _Q: Ok, you convinced me to try it! How can I install it and what are it's dependencies?_
 
-  _**A:**_ Download the sources and build **Latte** also remember install the dependencies. Please read [README](https://github.com/psifidotos/Latte-Dock/blob/master/README.md) and [INSTALLATION](https://github.com/psifidotos/Latte-Dock/blob/master/INSTALLATION.md). But if you have problems or doubts you can [ask us](https://github.com/psifidotos/Latte-Dock/issues/203). 
+  _**A:**_ Download the sources and build **Latte** also remember to install the dependencies. Please read [README](https://github.com/psifidotos/Latte-Dock/blob/master/README.md) and [INSTALLATION](https://github.com/psifidotos/Latte-Dock/blob/master/INSTALLATION.md). But if you have problems or doubts you can [ask us](https://github.com/psifidotos/Latte-Dock/issues/203). 
 
 ###  _Q: Which distributions have packages for it, so to install it via P.M. ?_
 
   _**A:**_ Please read at the bottom of [Latte Dock Main Page](https://github.com/psifidotos/Latte-Dock) the [Repositories](https://github.com/psifidotos/Latte-Dock#from-repositories) section.
 
-###  _Q: After the launcher bouncing animation the window showing isnt smooth?_
+###  _Q: After the launcher bouncing animation the window showing isn't smooth?_
 
   _**A:**_ try the following steps,
    1. Go to `Plasma System Settings -> Applications -> Launch Feedback -> (disable) Task Manager` animation
-   2. If the problem remains then your application desktop file is might missing the **StartupWMClass** record. For Inkscape that would be: `StartupWMClass=inkscape`
-      you can use the `xprop` program in order to identify correctly that value.
+   2. If the problem remains then your application desktop file might be missing the **StartupWMClass** record. For Inkscape that would be: `StartupWMClass=inkscape`
+      you can use the `xprop` program in order to identify that value correctly.
 
 ###  _Q: What are some basic configuration options?_
 
