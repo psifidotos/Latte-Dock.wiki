@@ -71,12 +71,10 @@ But some special features are: Visibility, Zoom Effect and Add widgets/plasmoids
 ###  _Q: Where is the configuration(s) stored?_
 
   _**A:**_ Be careful!!
+`cat ~/.config/lattedock-appletsrc`
 `cat ~/.config/lattedockrc`
 
-Also check out the files in ~/.config/latte/  
-Each layout has its own layout.latte config file
-
-###  _Q: Inside the layout.latte config files in `~/.config/latte/` I see various stuff. Can you explain a little the idea behind those?_
+###  _Q: Inside `~/.config/lattedock-appletsrc` I see various stuff. Can you explain a little the idea behind those?_
 
  _**A:**_ Config is organized based on `Containments` (eg `[Containments][1]`). Each of those have a number to distiguish one from the other and each one also has different blocks of options. That's where `applets` come in to play and each `Containment` has it's applets (usually one - `[Containments][1][Applets][2]`).  So it goes like:  
 
