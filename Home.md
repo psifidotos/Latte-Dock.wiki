@@ -1,5 +1,4 @@
-This wiki now moved to https://community.kde.org/LatteDock
-
+This wiki now moved to https://userbase.kde.org/LatteDock
 
 ![-latte icon-](http://i.imgur.com/LLoXdgK.png)
 
